@@ -1,5 +1,5 @@
 import React from 'react';
-import { FileText, Download, Link, Youtube, Github, CheckCircle2, FileCode, ArrowRight } from 'lucide-react';
+import { FileText, Download, Link, Video, Code2, CheckCircle2, FileCode, ArrowRight } from 'lucide-react';
 
 export default function ResumeAttachmentGuide() {
   const attachmentList = [
@@ -7,7 +7,7 @@ export default function ResumeAttachmentGuide() {
       role: "Backend Developer (2 Positions)",
       project: "Unspoken Bond Quiz App",
       attachment: "GitHub Repository / Vercel Live Link",
-      icon: Github,
+      icon: Code2,
       desc: "โชว์ทักษะ TypeScript, Express.js REST API, Zod Schema Validation"
     },
     {
@@ -21,7 +21,7 @@ export default function ResumeAttachmentGuide() {
       role: "AI Specialist (1 Position)",
       project: "MoneyPrinterTurbo",
       attachment: "GitHub Repo / Python Code Snippet",
-      icon: Github,
+      icon: Code2,
       desc: "โชว์ทักษะ Multi-LLM API Integration, Prompt Engineering, Automation Pipeline"
     },
     {
@@ -35,7 +35,7 @@ export default function ResumeAttachmentGuide() {
       role: "AI Specialist & Data Eng",
       project: "Movie Review Data Analytics G06",
       attachment: "รายงานการวิเคราะห์ข้อมูล G06.pdf + YouTube Link",
-      icon: Youtube,
+      icon: Video,
       desc: "โชว์ทักษะ Data Preprocessing, Web Scraping, Network Graph Recommendation Engine"
     },
     {

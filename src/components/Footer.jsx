@@ -1,5 +1,5 @@
 import React from 'react';
-import { Terminal, CheckCircle2, ArrowUpRight, Github, Mail, Globe } from 'lucide-react';
+import { Terminal, CheckCircle2, ArrowUpRight, Globe, Code2 } from 'lucide-react';
 
 export default function Footer() {
   return (
