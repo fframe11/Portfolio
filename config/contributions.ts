@@ -7,39 +7,60 @@ export interface contributionsInterface {
 
 export const contributionsUnsorted: contributionsInterface[] = [
   {
-    repo: "minimal-next-portfolio",
+    repo: "ETL-V2 (Data Serve / SDOQAP)",
     contibutionDescription:
-      "Open-source Next.js portfolio template. Trusted and forked by developers worldwide (130+ GitHub stars).",
-    repoOwner: "namanbarkiya",
-    link: "https://github.com/namanbarkiya/minimal-next-portfolio",
+      "Open-source Scalable Data Observability & Quality Assurance Platform with PySpark rules engine, schema drift governance, and React dashboards.",
+    repoOwner: "fframe11",
+    link: "https://github.com/fframe11/ETL-V2",
   },
   {
-    repo: "niya-saas-template",
+    repo: "fee-five (CDG Hackathon 2026 — Top 21 Finalist)",
     contibutionDescription:
-      "Modern Next.js SaaS template. Production-ready starter for devs and AI startups (30+ GitHub stars).",
-    repoOwner: "namanbarkiya",
-    link: "https://github.com/namanbarkiya/niya-saas-template",
+      "TAM AI assistive mobility system for visually and mobility impaired users featuring Flutter voice UX, PostGIS barrier routing, YOLOv8, and Bangkok GTFS.",
+    repoOwner: "fframe11",
+    link: "https://github.com/fframe11/fee-five",
   },
   {
-    repo: "autogen",
+    repo: "cefr (Glova CEFR Mastery Platform)",
     contibutionDescription:
-      "Improved the gallery component to showcase the community work.",
-    repoOwner: "Microsoft",
-    link: "https://github.com/microsoft/autogen/pull/1445",
+      "Full-stack Next.js + Cloudflare Workers + Supabase English proficiency and Cambridge A1-C2 exam platform with 6 interactive skill studios.",
+    repoOwner: "fframe11",
+    link: "https://github.com/fframe11/cefr",
   },
   {
-    repo: "creativecommons",
+    repo: "-antigravity-s-tier-core",
     contibutionDescription:
-      "Closed Issue: Fixed navbar issue on the main website of creative common.",
-    repoOwner: "Creative Commons",
-    link: "https://github.com/creativecommons/creativecommons.github.io-source/pull/738",
+      "Enterprise AI agent ecosystem packaging 161+ domain skills, 46 MCP tool schema suites, Auto-Swarm workflows, and security guardrails.",
+    repoOwner: "fframe11",
+    link: "https://github.com/fframe11/-antigravity-s-tier-core",
   },
   {
-    repo: "creativecommons",
+    repo: "hackraton (SUT-DIGITAL HACKATHON 2026)",
     contibutionDescription:
-      "Added section for 'Other Opportunities' on main page.",
-    repoOwner: "Creative Commons",
-    link: "https://github.com/creativecommons/creativecommons.github.io-source/pull/719",
+      "Nucistion Thai food nutrition scanning, personalized dietary recommendation algorithms, and B2B clinical health analytics prototype.",
+    repoOwner: "fframe11",
+    link: "https://github.com/fframe11/hackraton",
+  },
+  {
+    repo: "Gpt_connect_Ant_Mcp",
+    contibutionDescription:
+      "Multi-agent Model Context Protocol (MCP) bridge using Adapter Pattern and AgentRegistry for deterministic Lead-to-DEV task orchestration.",
+    repoOwner: "fframe11",
+    link: "https://github.com/fframe11/Gpt_connect_Ant_Mcp",
+  },
+  {
+    repo: "Upgrad_Mobile_Perfomance",
+    contibutionDescription:
+      "Zero-root Android/Samsung One UI performance optimization toolkit preserving Knox 0x0 warranty bit and banking app Play Integrity.",
+    repoOwner: "fframe11",
+    link: "https://github.com/fframe11/Upgrad_Mobile_Perfomance",
+  },
+  {
+    repo: "Japanese Chamber of Commerce, Bangkok (JCCB) Scholarship",
+    contibutionDescription:
+      "Awarded academic scholarship while studying Digital Technology (Data Engineering) at Suranaree University of Technology (GPA 3.71).",
+    repoOwner: "Academic Honor",
+    link: "/Witchayut_Kaewngern_Resume.pdf",
   },
 ];
 

@@ -25,8 +25,7 @@ import profileImg from "@/public/profile-img.jpg";
 
 export const metadata: Metadata = {
   title: `${pagesConfig.home.metadata.title}`,
-  description:
-    "Naman Barkiya - Applied AI Engineer working at the intersection of AI, data, and scalable software systems. Explore my projects, experience, and contributions.",
+  description: siteConfig.description,
   alternates: {
     canonical: siteConfig.url,
   },
@@ -34,34 +33,19 @@ export const metadata: Metadata = {
 
 export default function IndexPage() {
   const featuredBlogs = getFeaturedBlogs();
-  // Structured data for personal portfolio
+
   const personSchema = {
     "@context": "https://schema.org",
     "@type": "Person",
     name: siteConfig.authorName,
     url: siteConfig.url,
-    image: siteConfig.ogImage,
-    jobTitle: "Applied AI Engineer",
-    sameAs: [siteConfig.links.github, siteConfig.links.twitter],
-  };
-
-  // Structured data for website as a software application (template)
-  const softwareSchema = {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: "Next.js Portfolio Template",
-    applicationCategory: "DeveloperApplication",
-    operatingSystem: "Web",
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "USD",
+    image: `${siteConfig.url}${siteConfig.ogImage}`,
+    jobTitle: "Data Engineer & Backend Developer",
+    alumniOf: {
+      "@type": "CollegeOrUniversity",
+      name: "Suranaree University of Technology",
     },
-    author: {
-      "@type": "Person",
-      name: siteConfig.authorName,
-      url: siteConfig.url,
-    },
+    sameAs: [siteConfig.links.github, siteConfig.links.linkedin],
   };
 
   return (
@@ -71,79 +55,91 @@ export default function IndexPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
       />
-      <Script
-        id="schema-software"
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
-      />
 
-      <section className="space-y-6 pb-8 pt-6 mb-0 md:pb-12 md:py-20 lg:py-32 h-screen flex items-center">
-        <div className="container flex max-w-[64rem] flex-col items-center gap-4 text-center -mt-20">
+      <section className="space-y-6 pb-8 pt-6 mb-0 md:pb-12 md:py-20 lg:py-32 min-h-[calc(100vh-5rem)] flex items-center">
+        <div className="container flex max-w-[64rem] flex-col items-center gap-4 text-center -mt-10">
           <Image
             src={profileImg}
-            height={100}
-            width={100}
-            sizes="100vw"
-            className="bg-primary rounded-full mb-0 h-auto md:mb-2 w-[60%] max-w-[16rem] border-8 border-primary"
-            alt="Naman Barkiya - Applied AI Engineer Portfolio"
+            height={160}
+            width={160}
+            sizes="160px"
+            className="bg-primary rounded-full mb-0 h-36 w-36 sm:h-44 sm:w-44 md:mb-2 object-cover border-8 border-primary"
+            alt="Witchayut Kaewngern - Data Engineer & Backend Developer"
             priority
           />
           <AnimatedText
             as="h1"
-            delay={0.2}
+            delay={0.05}
             className="font-heading text-3xl sm:text-5xl md:text-6xl lg:text-7xl"
           >
-            Naman Barkiya
+            Witchayut Kaewngern
           </AnimatedText>
           <AnimatedText
             as="h3"
-            delay={0.4}
+            delay={0.1}
             className="font-heading text-base sm:text-xl md:text-xl lg:text-2xl"
           >
-            Applied AI Engineer
+            Data Engineer & Backend Developer
           </AnimatedText>
-          <div className="mt-4 max-w-[42rem] text-center">
+          <div className="mt-4 max-w-[46rem] text-center">
             <p className="leading-normal text-muted-foreground text-sm sm:text-base">
-              Software engineer working at the intersection of AI, data, and
-              scalable software systems.
+              Third-year Digital Technology student at Suranaree University of
+              Technology (GPA 3.71) specializing in Data Engineering, reliable
+              NestJS &amp; FastAPI backends, computer vision MLOps, and applied
+              AI systems.
             </p>
           </div>
 
-          <div className="flex flex-col mt-10 items-center justify-center sm:flex-row sm:space-x-4 gap-3">
-            <AnimatedText delay={0.6}>
+          <div className="flex flex-col mt-8 items-center justify-center sm:flex-row sm:space-x-4 gap-3">
+            <AnimatedText delay={0.15}>
               <Link
                 href={"/resume"}
                 target="_blank"
                 className={cn(buttonVariants({ size: "lg" }))}
-                aria-label="View resume"
+                aria-label="View Witchayut Kaewngern resume"
               >
                 <Icons.post className="w-4 h-4 mr-2" /> Resume
               </Link>
             </AnimatedText>
-            <AnimatedText delay={0.8}>
+            <AnimatedText delay={0.2}>
               <Link
-                href={"/contact"}
-                rel="noreferrer"
+                href={"/projects"}
                 className={cn(
                   buttonVariants({
                     variant: "outline",
                     size: "lg",
                   })
                 )}
-                aria-label="Contact Naman Barkiya"
+                aria-label="Explore projects and live demos"
+              >
+                <Icons.externalLink className="w-4 h-4 mr-2" /> Live Demos &amp;
+                Projects
+              </Link>
+            </AnimatedText>
+            <AnimatedText delay={0.25}>
+              <Link
+                href={"/contact"}
+                className={cn(
+                  buttonVariants({
+                    variant: "outline",
+                    size: "lg",
+                  })
+                )}
+                aria-label="Contact Witchayut Kaewngern"
               >
                 <Icons.contact className="w-4 h-4 mr-2" /> Contact
               </Link>
             </AnimatedText>
           </div>
-          <AnimatedText delay={1.2}>
-            <Icons.chevronDown className="h-6 w-6 mt-10" />
+          <AnimatedText delay={0.3}>
+            <Icons.chevronDown className="h-6 w-6 mt-8" />
           </AnimatedText>
         </div>
       </section>
+
       <AnimatedSection
         direction="up"
-        className="container space-y-6 bg-muted py-10 my-14"
+        className="container space-y-6 bg-muted py-10 my-14 rounded-xl"
         id="projects"
       >
         <div className="mx-auto flex max-w-[58rem] flex-col items-center space-y-4 text-center">
@@ -178,11 +174,13 @@ export default function IndexPage() {
         <AnimatedText delay={0.4} className="flex justify-center">
           <Link href="/projects">
             <Button variant={"outline"} className="rounded-xl">
-              <Icons.chevronDown className="mr-2 h-4 w-4" /> View All
+              <Icons.chevronDown className="mr-2 h-4 w-4" /> View All 16
+              Projects
             </Button>
           </Link>
         </AnimatedText>
       </AnimatedSection>
+
       <AnimatedSection
         direction="up"
         className="container space-y-6 py-10 my-14"
@@ -222,9 +220,10 @@ export default function IndexPage() {
           </Link>
         </AnimatedText>
       </AnimatedSection>
+
       <AnimatedSection
         direction="up"
-        className="container space-y-6 bg-muted py-10 my-14"
+        className="container space-y-6 bg-muted py-10 my-14 rounded-xl"
         id="contributions"
       >
         <div className="mx-auto flex max-w-[58rem] flex-col items-center space-y-4 text-center">
@@ -251,6 +250,7 @@ export default function IndexPage() {
           </Link>
         </AnimatedText>
       </AnimatedSection>
+
       <AnimatedSection
         direction="up"
         className="container space-y-6 py-10 my-14"
@@ -291,9 +291,10 @@ export default function IndexPage() {
           </Link>
         </AnimatedText>
       </AnimatedSection>
+
       <AnimatedSection
         direction="up"
-        className="container space-y-6 bg-muted py-10 my-14"
+        className="container space-y-6 bg-muted py-10 my-14 rounded-xl"
         id="skills"
       >
         <div className="mx-auto flex max-w-[58rem] flex-col items-center space-y-4 text-center">

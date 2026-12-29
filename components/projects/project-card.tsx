@@ -17,28 +17,46 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         <Image
           className="rounded-lg border border-border object-cover"
           src={project.companyLogoImg}
-          alt="img"
+          alt={project.companyName}
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           fill
         />
       </div>
       <div className="pt-5 space-y-3 flex flex-col flex-grow">
-        <h5 className="text-2xl font-bold tracking-tight text-foreground">
+        <h5 className="text-xl font-bold tracking-tight text-foreground">
           {project.companyName}
         </h5>
-        <p className="line-clamp-3 font-normal text-muted-foreground flex-grow">
+        <p className="line-clamp-3 font-normal text-sm text-muted-foreground flex-grow">
           {project.shortDescription}
         </p>
         <div className="flex gap-2 flex-wrap">
           <ChipContainer textArr={project.category} />
         </div>
-        <Link href={`/projects/${project.id}`} className="mt-auto">
-          <Button variant={"default"} className="mt-2 w-full sm:w-auto">
-            Read more
-            <Icons.chevronRight className="w-4 ml-1" />
-          </Button>
-        </Link>
+        <div className="mt-auto pt-2 flex flex-wrap items-center gap-2 pr-10">
+          <Link href={`/projects/${project.id}`}>
+            <Button variant={"default"} size="sm">
+              Read more
+              <Icons.chevronRight className="w-4 ml-1" />
+            </Button>
+          </Link>
+          {project.websiteLink && (
+            <Link
+              href={project.websiteLink}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Button variant={"outline"} size="sm">
+                Live Demo
+                <Icons.externalLink className="w-3.5 h-3.5 ml-1.5" />
+              </Button>
+            </Link>
+          )}
+        </div>
       </div>
-      <div className="absolute bottom-4 right-4 p-3 rounded-full bg-background border border-border hidden md:block">
+      <div
+        className="absolute bottom-4 right-4 p-2.5 rounded-full bg-background border border-border hidden md:block"
+        title={project.type}
+      >
         {project.type === "Personal" ? (
           <Icons.userFill className="h-4 w-4" />
         ) : (

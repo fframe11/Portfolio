@@ -56,11 +56,40 @@ export type ValidSkills =
   | "Flutter"
   | "Dart"
   | "Flask"
-  | "Django"
-  | "FastAPI"
   | "SQL"
   | "NoSQL"
-  | "Framer Motion";
+  | "Framer Motion"
+  | "Apache Spark"
+  | "MinIO S3"
+  | "MLflow"
+  | "Elasticsearch"
+  | "Grafana"
+  | "Cloudflare Workers"
+  | "YOLOv8"
+  | "SAM"
+  | "OpenCV"
+  | "Scikit-Learn"
+  | "Pandas"
+  | "Zod"
+  | "Vite"
+  | "PostGIS"
+  | "MCP"
+  | "LLM Agents"
+  | "CVAT"
+  | "Roboflow"
+  | "MetaTrader 5"
+  | "PineScript"
+  | "Tauri"
+  | "Remotion"
+  | "n8n"
+  | "FFmpeg"
+  | "NetworkX"
+  | "PowerShell"
+  | "Android ADB"
+  | "VB.NET"
+  | "SQL Server"
+  | "GTFS"
+  | "Render";
 
 export type ValidCategory =
   | "Full Stack"
@@ -69,7 +98,12 @@ export type ValidCategory =
   | "UI/UX"
   | "Web Dev"
   | "Mobile Dev"
-  | "3D Modeling";
+  | "Data Engineering"
+  | "AI & ML"
+  | "Computer Vision"
+  | "MLOps"
+  | "Quant & Trading"
+  | "DevTools";
 
 export type ValidExpType = "Personal" | "Professional";
 

@@ -1,6 +1,3 @@
-# Allow all crawlers
 User-agent: *
 Allow: /
-
-# Sitemap location
-Sitemap: https://nbarkiya.xyz/sitemap.xml 
+Sitemap: https://witchayut-portfolio.onrender.com/sitemap.xml

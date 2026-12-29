@@ -8,78 +8,84 @@ type PagesConfig = {
       title: string;
       description: string;
     };
-    // featuredDescription: string;
   };
 };
 
 export const pagesConfig: PagesConfig = {
   home: {
     title: "Home",
-    description: "Welcome to my portfolio website.",
+    description: "Welcome to Witchayut Kaewngern's engineering portfolio.",
     metadata: {
       title: "Home",
-      description: "Naman Barkiya's portfolio website.",
+      description:
+        "Witchayut Kaewngern — Data Engineer, Backend Developer & Applied AI Builder.",
     },
   },
   skills: {
     title: "Skills",
-    description: "Key skills that define my professional identity.",
+    description:
+      "Core engineering, data platform, backend, and applied AI technologies I ship with.",
     metadata: {
       title: "Skills",
       description:
-        "Naman Barkiya's key skills that define his professional identity.",
+        "Technical skills of Witchayut Kaewngern across Data Engineering, Backend Development, MLOps, and Applied AI.",
     },
   },
   projects: {
     title: "Projects",
-    description: "Showcasing impactful projects and technical achievements.",
+    description:
+      "Production systems, live web demos, data engineering platforms, MLOps pipelines, and applied AI projects.",
     metadata: {
       title: "Projects",
-      description: "Naman Barkiya's projects in building web applications.",
+      description:
+        "Selected engineering projects and verified live demos built by Witchayut Kaewngern.",
     },
   },
   contact: {
     title: "Contact",
-    description: "Let's connect and explore collaborations.",
+    description:
+      "Open to Data Engineering, Backend Development, and Applied AI collaborations.",
     metadata: {
       title: "Contact",
-      description: "Contact Naman Barkiya.",
+      description: "Get in touch with Witchayut Kaewngern.",
     },
   },
   contributions: {
-    title: "Contributions",
-    description: "Open-source contributions and community involvement.",
+    title: "Open Source & Awards",
+    description:
+      "Public GitHub repositories, hackathon honors, and community engineering toolkits.",
     metadata: {
-      title: "Contributions",
+      title: "Open Source & Awards",
       description:
-        "Naman Barkiya's open-source contributions and community involvement.",
+        "Open-source repositories, hackathons, and technical contributions by Witchayut Kaewngern.",
     },
   },
   resume: {
     title: "Resume",
-    description: "Naman Barkiya's resume.",
+    description: "Witchayut Kaewngern's resume.",
     metadata: {
       title: "Resume",
-      description: "Naman Barkiya's resume.",
+      description: "View or download Witchayut Kaewngern's resume (PDF).",
     },
   },
   blogs: {
-    title: "Blogs",
+    title: "Engineering Notes",
     description:
-      "Thoughts on AI, software engineering, and building in public.",
+      "Deep dives on data observability, reliable NestJS backends, and computer vision MLOps.",
     metadata: {
-      title: "Blogs",
+      title: "Engineering Notes",
       description:
-        "Naman Barkiya's blog — thoughts on AI, software engineering, and building in public.",
+        "Technical architecture notes by Witchayut Kaewngern on data pipelines, backends, and applied AI.",
     },
   },
   experience: {
     title: "Experience",
-    description: "Professional journey and career timeline.",
+    description:
+      "Work experience across backend engineering, data engineering, and production partnerships.",
     metadata: {
       title: "Experience",
       description:
-        "Naman Barkiya's professional journey and experience timeline.",
+        "Professional experience and academic background of Witchayut Kaewngern.",
     },
   },
 };

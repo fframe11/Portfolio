@@ -46,14 +46,26 @@ import { IoIosGitBranch } from "react-icons/io";
 import {
   SiAmazonwebservices,
   SiAngular,
+  SiApachespark,
   SiBootstrap,
+  SiCloudflare,
   SiCss3,
+  SiDart,
+  SiDocker,
+  SiElasticsearch,
   SiExpress,
+  SiFastapi,
+  SiFlutter,
+  SiGit,
   SiGmail,
+  SiGooglecloud,
+  SiGrafana,
   SiGraphql,
   SiHtml5,
   SiJavascript,
   SiLinkedin,
+  SiMinio,
+  SiMlflow,
   SiMongodb,
   SiMui,
   SiMysql,
@@ -61,11 +73,20 @@ import {
   SiNetlify,
   SiNextdotjs,
   SiNodedotjs,
+  SiOpencv,
+  SiPostgresql,
+  SiPrisma,
+  SiPython,
+  SiPytorch,
   SiReact,
+  SiRedis,
   SiRedux,
+  SiScikitlearn,
   SiSocketdotio,
+  SiSupabase,
   SiTailwindcss,
   SiTypescript,
+  SiVercel,
   SiX,
 } from "react-icons/si";
 
@@ -107,12 +128,24 @@ export const Icons = {
   star: AiFillStar,
   amazonaws: SiAmazonwebservices,
   angular: SiAngular,
+  apachespark: SiApachespark,
   bootstrap: SiBootstrap,
+  cloudflare: SiCloudflare,
   css3: SiCss3,
+  dart: SiDart,
+  docker: SiDocker,
+  elasticsearch: SiElasticsearch,
   express: SiExpress,
+  fastapi: SiFastapi,
+  flutter: SiFlutter,
+  git: SiGit,
+  googlecloud: SiGooglecloud,
+  grafana: SiGrafana,
   graphql: SiGraphql,
   html5: SiHtml5,
   javascript: SiJavascript,
+  minio: SiMinio,
+  mlflow: SiMlflow,
   mongodb: SiMongodb,
   mui: SiMui,
   mysql: SiMysql,
@@ -120,11 +153,20 @@ export const Icons = {
   netlify: SiNetlify,
   nextjs: SiNextdotjs,
   nodejs: SiNodedotjs,
+  opencv: SiOpencv,
+  postgresql: SiPostgresql,
+  prisma: SiPrisma,
+  python: SiPython,
+  pytorch: SiPytorch,
   react: SiReact,
+  redis: SiRedis,
   redux: SiRedux,
+  scikitlearn: SiScikitlearn,
   socketio: SiSocketdotio,
+  supabase: SiSupabase,
   tailwindcss: SiTailwindcss,
   typescript: SiTypescript,
+  vercel: SiVercel,
   gmail: SiGmail,
   twitter: SiX,
   linkedin: SiLinkedin,
@@ -163,10 +205,10 @@ export const Icons = {
           className="tick"
           fill="none"
           stroke="currentColor"
-          stroke-width="4"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          stroke-miterlimit="10"
+          strokeWidth="4"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeMiterlimit="10"
           d="M14 27l5.917 4.917L34 17"
         />
       </svg>

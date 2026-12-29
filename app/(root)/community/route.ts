@@ -1,13 +1,9 @@
 import { NextResponse } from "next/server";
 
+import { siteConfig } from "@/config/site";
+
 export async function GET() {
-  const discordLink = process.env.NEXT_PUBLIC_DISCORD_LINK;
-
-  if (!discordLink) {
-    return new NextResponse("Discord link not configured", {
-      status: 500,
-    });
-  }
-
-  return NextResponse.redirect(discordLink);
+  return NextResponse.redirect(
+    process.env.NEXT_PUBLIC_DISCORD_LINK || siteConfig.links.github
+  );
 }

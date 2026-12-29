@@ -1,6 +1,7 @@
 "use client";
 
 import { zodResolver } from "@hookform/resolvers/zod";
+import { useState } from "react";
 import { useForm } from "react-hook-form";
 import * as z from "zod";
 
@@ -31,8 +32,7 @@ const formSchema = z.object({
 
 export function ContactForm() {
   const storeModal = useModalStore();
-
-  // const [open, setOpen] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
@@ -44,8 +44,8 @@ export function ContactForm() {
     },
   });
 
-  // 2. Define a submit handler.
   async function onSubmit(values: z.infer<typeof formSchema>) {
+    setSubmitting(true);
     try {
       const response = await fetch("/api/contact", {
         method: "POST",
@@ -55,18 +55,37 @@ export function ContactForm() {
         body: JSON.stringify(values),
       });
 
-      form.reset();
+      const data = await response.json().catch(() => ({}));
 
-      if (response.status === 200) {
+      if (response.ok) {
+        form.reset();
+        const directNote =
+          data?.mode === "direct"
+            ? " For urgent inquiries, feel free to email witchayut.kgn@gmail.com directly."
+            : "";
         storeModal.onOpen({
-          title: "Thankyou!",
-          description:
-            "Your message has been received! I appreciate your contact and will get back to you shortly.",
+          title: "Thank you!",
+          description: `Your message has been received. I will get back to you shortly.${directNote}`,
           icon: Icons.successAnimated,
         });
+      } else {
+        storeModal.onOpen({
+          title: "Could not send message",
+          description:
+            data?.error ||
+            "Please reach out directly at witchayut.kgn@gmail.com.",
+          icon: Icons.warning,
+        });
       }
-    } catch (err) {
-      console.log("Err!", err);
+    } catch {
+      storeModal.onOpen({
+        title: "Network error",
+        description:
+          "Unable to reach the server right now. Please email witchayut.kgn@gmail.com directly.",
+        icon: Icons.warning,
+      });
+    } finally {
+      setSubmitting(false);
     }
   }
 
@@ -85,9 +104,6 @@ export function ContactForm() {
               <FormControl>
                 <Input placeholder="Enter your name" {...field} />
               </FormControl>
-              {/* <FormDescription>
-                                This is your public display name.
-                            </FormDescription> */}
               <FormMessage />
             </FormItem>
           )}
@@ -125,16 +141,15 @@ export function ContactForm() {
             <FormItem>
               <FormLabel>Social (optional)</FormLabel>
               <FormControl>
-                <Input placeholder="Link for social account" {...field} />
+                <Input placeholder="https://linkedin.com/in/..." {...field} />
               </FormControl>
-              {/* <FormDescription>
-                                This is your public display name.
-                            </FormDescription> */}
               <FormMessage />
             </FormItem>
           )}
         />
-        <Button type="submit">Submit</Button>
+        <Button type="submit" disabled={submitting}>
+          {submitting ? "Sending..." : "Submit"}
+        </Button>
       </form>
     </Form>
   );

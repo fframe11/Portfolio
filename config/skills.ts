@@ -9,152 +9,179 @@ export interface skillsInterface {
 
 export const skillsUnsorted: skillsInterface[] = [
   {
-    name: "Next.js",
+    name: "Python",
     description:
-      "Effortlessly build dynamic apps with routing, layouts, loading UI, and API routes.",
+      "Data pipelines, FastAPI backends, computer vision workflows, NLP modeling, and quantitative automation.",
     rating: 5,
-    icon: Icons.nextjs,
+    icon: Icons.python,
   },
   {
-    name: "React",
+    name: "TypeScript",
     description:
-      "Craft interactive user interfaces using components, state, props, and virtual DOM.",
-    rating: 5,
-    icon: Icons.react,
-  },
-  {
-    name: "GraphQL",
-    description:
-      "Fetch data precisely with a powerful query language for APIs and runtime execution.",
-    rating: 4,
-    icon: Icons.graphql,
-  },
-  {
-    name: "Nest.js",
-    description:
-      "Create scalable and modular applications with a progressive Node.js framework.",
-    rating: 4,
-    icon: Icons.nestjs,
-  },
-  {
-    name: "express.js",
-    description:
-      "Build web applications and APIs quickly using a fast, unopinionated Node.js framework.",
-    rating: 5,
-    icon: Icons.express,
-  },
-  {
-    name: "Node.js",
-    description:
-      "Run JavaScript on the server side, enabling dynamic and responsive applications.",
-    rating: 5,
-    icon: Icons.nodejs,
-  },
-  {
-    name: "MongoDB",
-    description:
-      "Store and retrieve data seamlessly with a flexible and scalable NoSQL database.",
-    rating: 5,
-    icon: Icons.mongodb,
-  },
-  {
-    name: "Typescript",
-    description:
-      "Enhance JavaScript with static types, making code more understandable and reliable.",
+      "End-to-end strict type safety across NestJS modular backends, Next.js apps, and Zod-validated APIs.",
     rating: 5,
     icon: Icons.typescript,
   },
   {
-    name: "Javascript",
+    name: "NestJS",
     description:
-      "Create interactive and dynamic web experiences with the versatile scripting language.",
+      "Modular monolith backends with Prisma, RBAC, Transactional Outbox, Idempotency, and Redis rate limiting.",
     rating: 5,
-    icon: Icons.javascript,
+    icon: Icons.nestjs,
   },
   {
-    name: "HTML 5",
+    name: "FastAPI",
     description:
-      "Structure web content beautifully with the latest version of HyperText Markup Language.",
+      "High-performance async Python REST APIs with OpenAPI docs, PostGIS geospatial queries, and AI agents.",
+    rating: 5,
+    icon: Icons.fastapi,
+  },
+  {
+    name: "PostgreSQL",
+    description:
+      "Relational schema design, Prisma migrations, PostGIS spatial queries, indexing, and audit trail logging.",
+    rating: 5,
+    icon: Icons.postgresql,
+  },
+  {
+    name: "Apache Spark",
+    description:
+      "Config-driven PySpark data quality validation engines, Medallion lakehouse pipelines, and anomaly detection.",
+    rating: 5,
+    icon: Icons.apachespark,
+  },
+  {
+    name: "Docker",
+    description:
+      "Containerized multi-service stacks for MLflow, MinIO, CVAT, FastAPI, NestJS, and reproducible local/cloud deploys.",
+    rating: 5,
+    icon: Icons.docker,
+  },
+  {
+    name: "Next.js",
+    description:
+      "Full-stack App Router web platforms deployed on Cloudflare Workers, Vercel, and Render with SSR and API routes.",
+    rating: 5,
+    icon: Icons.nextjs,
+  },
+  {
+    name: "Prisma",
+    description:
+      "Type-safe PostgreSQL schema modeling, automated CI/CD database migrations, and atomic transactional workflows.",
+    rating: 5,
+    icon: Icons.prisma,
+  },
+  {
+    name: "MinIO S3",
+    description:
+      "Self-hosted S3-compatible object storage pipelines ingesting and verifying 10,000+ computer vision assets.",
     rating: 4,
-    icon: Icons.html5,
+    icon: Icons.minio,
   },
   {
-    name: "CSS 3",
+    name: "MLflow",
     description:
-      "Style web pages creatively with the latest iteration of Cascading Style Sheets.",
+      "Experiment tracking, metric comparison, S3 artifact storage, and model lifecycle management for CV/ML teams.",
     rating: 4,
-    icon: Icons.css3,
+    icon: Icons.mlflow,
   },
   {
-    name: "React Native",
+    name: "Google Cloud",
     description:
-      "Develop cross-platform mobile apps using React for consistent and engaging experiences.",
+      "Production deployments on Cloud Run, Pub/Sub event workers, and Google Identity Platform authentication.",
+    rating: 4,
+    icon: Icons.googlecloud,
+  },
+  {
+    name: "Redis",
+    description:
+      "Distributed rate limiting, low-latency caching, and state coordination for high-reliability backend APIs.",
+    rating: 4,
+    icon: Icons.redis,
+  },
+  {
+    name: "React",
+    description:
+      "Interactive data observability dashboards, desktop trading cockpits, and responsive web applications.",
     rating: 4,
     icon: Icons.react,
   },
   {
-    name: "Angular",
+    name: "Node.js",
     description:
-      "Build dynamic web apps with a TypeScript-based open-source framework by Google.",
-    rating: 3,
-    icon: Icons.angular,
+      "Server-side APIs, Express microservices, worker processes, and automated build/validation scripts.",
+    rating: 5,
+    icon: Icons.nodejs,
   },
   {
-    name: "Redux",
+    name: "PyTorch",
     description:
-      "Manage app state effectively using a predictable and centralized state container.",
+      "GPU-accelerated YOLOv8 and Segment Anything Model (SAM) inference and custom dataset auto-labeling.",
     rating: 4,
-    icon: Icons.redux,
+    icon: Icons.pytorch,
   },
   {
-    name: "Socket.io",
+    name: "OpenCV",
     description:
-      "Enable real-time, bidirectional communication between clients and servers effortlessly.",
-    rating: 3,
-    icon: Icons.socketio,
-  },
-  {
-    name: "Material UI",
-    description:
-      "Create stunning and responsive UIs with a popular React UI framework.",
+      "Real-time RTSP CCTV video stream capture, frame preprocessing, and bounding-box visualization pipelines.",
     rating: 4,
-    icon: Icons.mui,
+    icon: Icons.opencv,
   },
-
+  {
+    name: "Scikit-Learn",
+    description:
+      "TF-IDF NLP classification across 1M-row text corpora, ensemble meta-labeling, and model evaluation.",
+    rating: 4,
+    icon: Icons.scikitlearn,
+  },
+  {
+    name: "Elasticsearch",
+    description:
+      "Schema-drift proposal governance queues, metadata indexing, and observability event search.",
+    rating: 4,
+    icon: Icons.elasticsearch,
+  },
+  {
+    name: "Grafana",
+    description:
+      "Real-time operational dashboards tracking data quality scores, drift alerts, and Population Stability Index.",
+    rating: 4,
+    icon: Icons.grafana,
+  },
+  {
+    name: "Supabase",
+    description:
+      "Managed Postgres, authentication, row-level security, and real-time sync for Next.js applications.",
+    rating: 4,
+    icon: Icons.supabase,
+  },
+  {
+    name: "Cloudflare Workers",
+    description:
+      "Edge deployment of Next.js applications via OpenNext and Wrangler with strict security headers.",
+    rating: 4,
+    icon: Icons.cloudflare,
+  },
+  {
+    name: "Flutter & Dart",
+    description:
+      "Accessible cross-platform mobile apps with voice-only navigation UX and real-time AI assistant integration.",
+    rating: 4,
+    icon: Icons.flutter,
+  },
   {
     name: "Tailwind CSS",
     description:
-      "Design beautiful, modern websites faster with a utility-first CSS framework.",
-    rating: 5,
+      "Rapid design-system implementation for clean, responsive light and dark user interfaces.",
+    rating: 4,
     icon: Icons.tailwindcss,
   },
   {
-    name: "AWS",
+    name: "Git & CI/CD",
     description:
-      "Utilize Amazon Web Services to build and deploy scalable, reliable, and secure applications.",
-    rating: 3,
-    icon: Icons.amazonaws,
-  },
-  {
-    name: "Bootstrap",
-    description:
-      "Quickly create responsive and appealing web designs using a popular CSS framework.",
-    rating: 2,
-    icon: Icons.bootstrap,
-  },
-  {
-    name: "MySQL",
-    description:
-      "Manage and organize relational databases efficiently for data-driven applications.",
-    rating: 2,
-    icon: Icons.mysql,
-  },
-  {
-    name: "Netlify",
-    description:
-      "Manage and organize relational databases efficiently for data-driven applications.",
-    rating: 4,
-    icon: Icons.netlify,
+      "Automated testing, Prisma migration pipelines, PR review workflows, and multi-environment delivery.",
+    rating: 5,
+    icon: Icons.git,
   },
 ];
 

@@ -9,7 +9,7 @@ export const routesConfig: any = {
       href: "/experience",
     },
     {
-      title: "Contributions",
+      title: "Open Source",
       href: "/contributions",
     },
     {
@@ -17,12 +17,8 @@ export const routesConfig: any = {
       href: "/skills",
     },
     {
-      title: "Blogs",
+      title: "Notes",
       href: "/blogs",
-    },
-    {
-      title: "Community",
-      href: "/community",
     },
     {
       title: "Contact",
