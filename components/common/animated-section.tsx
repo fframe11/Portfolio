@@ -19,10 +19,10 @@ export const AnimatedSection = ({
   id,
 }: AnimatedSectionProps) => {
   const directionOffset = {
-    up: { y: 50 },
-    down: { y: -50 },
-    left: { x: 50 },
-    right: { x: -50 },
+    up: { y: 20 },
+    down: { y: -20 },
+    left: { x: 20 },
+    right: { x: -20 },
   };
 
   const initialOffset = directionOffset[direction];
@@ -37,12 +37,12 @@ export const AnimatedSection = ({
         x: 0,
         y: 0,
         transition: {
-          duration: 0.8,
-          delay,
+          duration: 0.4,
+          delay: Math.min(delay, 0.2),
           ease: "easeOut" as const,
         },
       }}
-      viewport={{ once: true, margin: "-100px" }}
+      viewport={{ once: true, amount: "some" }}
     >
       {children}
     </motion.div>
