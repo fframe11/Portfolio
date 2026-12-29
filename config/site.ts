@@ -14,7 +14,7 @@ export const siteConfig = {
     email: "mailto:witchayut.kgn@gmail.com",
     templateRepo: "https://github.com/fframe11/Portfolio",
   },
-  ogImage: "/og-image.png",
+  ogImage: "/og-image-v2.png",
   iconIco: "/favicon.ico",
   logoIcon: "/logo.png",
   keywords: [
