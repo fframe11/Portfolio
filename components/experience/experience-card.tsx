@@ -39,7 +39,7 @@ const ExperienceCard: React.FC<ExperienceCardProps> = ({ experience }) => {
               alt={experience.company}
               width={48}
               height={48}
-              className="w-full h-full object-contain p-2"
+              className="w-full h-full object-contain p-1"
             />
           </div>
         )}

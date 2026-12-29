@@ -43,6 +43,7 @@ export const experiences: ExperienceInterface[] = [
       "Docker",
       "CI/CD",
     ],
+    companyUrl: "https://itimplus.com",
     logo: "/experience/itim-logo.png",
   },
   {
@@ -72,7 +73,7 @@ export const experiences: ExperienceInterface[] = [
       "Tailwind CSS",
       "Vercel",
     ],
-    companyUrl: "https://unspoken-bond-quiz.vercel.app",
+    companyUrl: "https://foundy.pet",
     logo: "/experience/foundy-logo.png",
   },
   {
@@ -104,7 +105,7 @@ export const experiences: ExperienceInterface[] = [
       "Roboflow",
       "OpenCV",
     ],
-    companyUrl: "https://github.com/fframe11/Mlflow-Minio",
+    companyUrl: "https://thetigerteamacademy.net",
     logo: "/experience/tigerteam-logo.png",
   },
 ];

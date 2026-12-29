@@ -55,7 +55,7 @@ const Timeline: React.FC<TimelineProps> = ({ experiences }) => {
                       alt={experience.company}
                       width={64}
                       height={64}
-                      className="w-full h-full object-contain p-2"
+                      className="w-full h-full object-contain p-1"
                     />
                   </div>
                 )}
