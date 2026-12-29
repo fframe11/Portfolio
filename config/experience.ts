@@ -44,7 +44,7 @@ export const experiences: ExperienceInterface[] = [
       "CI/CD",
     ],
     companyUrl: "https://itimplus.com",
-    logo: "/experience/itim-logo.png",
+    logo: "/experience/itim-plus-logo.png",
   },
   {
     id: "foundy-unspoken-bond",
@@ -74,7 +74,7 @@ export const experiences: ExperienceInterface[] = [
       "Vercel",
     ],
     companyUrl: "https://foundy.pet",
-    logo: "/experience/foundy-logo.png",
+    logo: "/experience/foundy-pet-logo.png",
   },
   {
     id: "tiger-team-academy",
@@ -106,6 +106,6 @@ export const experiences: ExperienceInterface[] = [
       "OpenCV",
     ],
     companyUrl: "https://thetigerteamacademy.net",
-    logo: "/experience/tigerteam-logo.png",
+    logo: "/experience/tiger-team-academy-logo.png",
   },
 ];
